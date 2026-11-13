@@ -1,13 +1,3 @@
-"""
-Exercises:
-1) از کاربر گرید بگیرید و بازه نمره او را تعیین کنید . 
-2) برنامه ای بنویسید که 5 عدد از کاربر بگیرد و کوچکترین و بزرگترین آنها را چاپ کند
-3) برنامه ای برای تشخیص کامل بودن عدد بنویسید .
-4)برنامه ای بنویسید که آیتم های یک لیست را از اول به آخر بنویسد.
-5)
-"""
-
-"""
 grade = input("please enter a grade : ")   
 
 if grade == "A" or grade == "a" :
@@ -51,7 +41,7 @@ if total == num :
     print("Perfect Number")
 else :
     print("not a Perfect Namber")
-"""
+
 
 colers = [ "blue" , "red" , "green" , "black" , "pink"]
 colers_list = []
