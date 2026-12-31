@@ -5,9 +5,9 @@ for i in range(1 , 10):
         print(j * i , end=" ")
     print()
 
+print("---*"*20)
 
-
-for i in range(1 , 4):
+for i in range(1 , 3):
         print(" " * (3-i) , end="*" * (2*i-1))
         print()
 
@@ -15,6 +15,7 @@ for i in range(3 , 0 , -1):
         print(" " * (3-i) , end="*" * (2*i-1))
         print()
 
+print("---+"*20)
 
 num1 = int(input("please enter a number : "))
 num2 = int(input("please enter a number : "))
@@ -32,7 +33,7 @@ for num in range(num1 , num2 + 1) :
 
 print(prime)
 
-
+print("="*50)
 
 num = int(input("please enter a number : ")) 
 
@@ -49,6 +50,8 @@ if total == num :
 else :
     print("not perfect")
 
+print("_*"*50)
+
 n = int(input("please enter a number : ")) 
 
 a = 0 
@@ -60,6 +63,7 @@ for i in range(n) :
     a = b
     b = c
 
+print("+-+"*50)
 
 numm = int(input("please enter a number : "))
 reverse = 0
@@ -71,3 +75,4 @@ while numm > 0 :
 
 print(reverse)
 
+print("---!"*20)

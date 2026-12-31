@@ -1,5 +1,3 @@
-#۰۱۲۳۴۵۶۷۸۹
-
 list1 = [ 1 , 5 , 50 , 3 , 8 , 90 ]
 print(list1)
 print(list1.index(8))
